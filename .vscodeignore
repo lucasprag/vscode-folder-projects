@@ -5,7 +5,7 @@ node_modules/**
 .gitignore
 vsc-extension-quickstart.md
 **/tsconfig.json
-**/.eslintrc.json
+eslint.config.mjs
 esbuild.js
 package-lock.json
 .github/**
