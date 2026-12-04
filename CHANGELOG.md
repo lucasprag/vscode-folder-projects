@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-03
+
+- Updated minimatch to 11.0.9
+- Updated dev dependencies: TypeScript 6, ESLint 10, typescript-eslint 8.73
+- Migrated to ESLint flat config
+
 ## 0.1.0 - 2026-08-28
 
 - Folder Projects is now **100% free**. No license keys, no paid tiers, no feature gating, nothing to buy.
