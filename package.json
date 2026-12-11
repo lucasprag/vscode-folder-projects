@@ -127,6 +127,6 @@
     "typescript-eslint": "^8.73.0"
   },
   "dependencies": {
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.11"
   }
 }
